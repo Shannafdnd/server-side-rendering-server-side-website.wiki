@@ -18,8 +18,9 @@ Bij deze leertaak hoort de deeltaak:
 Je leert hoe je server-side data kunt gebruiken voor het maken van een website.
 
 ## Inhoudsopgave:
-* Analyseren
-* Ontwerpen
-* Bouwen
-* Testen
-* Feedback
+* [Analyseren](https://github.com/Shannafdnd/server-side-rendering-server-side-website/wiki/1.-Analyseren)
+* [Ontwerpen](https://github.com/Shannafdnd/server-side-rendering-server-side-website/wiki/2.-Ontwerpen)
+* [Bouwen](https://github.com/Shannafdnd/server-side-rendering-server-side-website/wiki/3.-Bouwen)
+* [Intergreren](https://github.com/Shannafdnd/server-side-rendering-server-side-website/wiki/4.-Intergreren)
+* [Testen](https://github.com/Shannafdnd/server-side-rendering-server-side-website/wiki/5.-Testen)
+* [Feedback](https://github.com/Shannafdnd/server-side-rendering-server-side-website/wiki/6.-Feedback)
